@@ -1,5 +1,9 @@
 - Create more sample components to add via the Yeoman Generator's `extras` sub-gen
-    - Forms - [Add form api markup for Drupal 7 · Issue #2 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/2)
-    - Menus - [Add menu markup for Drupal 7 · Issue #4 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/4)
+    - Drupal 7
+        - Forms - [Add form api markup for Drupal 7 · Issue #2 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/2)
+        - Menus - [Add menu markup for Drupal 7 · Issue #4 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/4)
+    - Drupal 8
+        - Forms - [Add Form markup for Drupal 8 · Issue #5 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/5)
+        - Menus - [Add Menu markup for Drupal 8 · Issue #6 · phase2/generator-pattern-lab-starter](https://github.com/phase2/generator-pattern-lab-starter/issues/6)
 - Documentation
 - Spruce up default install; help non-technical people show it off better
