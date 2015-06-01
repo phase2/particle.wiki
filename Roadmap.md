@@ -1,0 +1,5 @@
+- Create more sample components to add via the Yeoman Generator's `extras` sub-gen
+    - Forms
+    - Menus
+- Documentation
+- Spruce up default install; help non-technical people show it off better
