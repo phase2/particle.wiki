@@ -1,0 +1,4 @@
+- [Your Frontend Methodology Is All of Them: Atomic Design & Pattern Lab | Phase2](http://www.phase2technology.com/blog/your-frontend-methodology-is-all-of-them-atomic-design-patternlab/)
+- [▶ DrupalCon Los Angeles 2015: The New Design Workflow - YouTube](https://www.youtube.com/watch?v=PdfxJO81cdA) - Shows how Pattern Lab is integrated into a Drupal theme.
+- [Prototyping and Drupal by Christopher Bloom](http://slides.com/illepic/drupal-prototyping#/)
+- [Pattern Lab for everyone else by Christopher Bloom](http://slides.com/illepic/pattern-lab-drupal#/)
