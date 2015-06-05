@@ -2,4 +2,4 @@
 
 [![](http://i.imgur.com/NKI6PwOh.png?2)](http://i.imgur.com/NKI6PwO.png?2) 
 
-<iframe width="640" height="480" src="https://www.youtube.com/embed/PdfxJO81cdA?rel=0" frameborder="0" allowfullscreen></iframe>
+[▶ DrupalCon Los Angeles 2015: The New Design Workflow - YouTube](https://www.youtube.com/watch?v=PdfxJO81cdA)
