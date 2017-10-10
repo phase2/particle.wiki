@@ -8,9 +8,9 @@
   * Twig file with header notes and declaration of vars, Sass file, JS file, MD file
 * Style guide step after pages “see northwell / adventist”
 * Simpler starting folder structure
-  *1. Remove numbers from folders and filenames 
-  *2. Able to build utility imports (mixin, sass, fonts, etc.)
-  *3. Moving build tools to a tools folder
+  1. Remove numbers from folders and filenames 
+  2. Able to build utility imports (mixin, sass, fonts, etc.)
+  3. Moving build tools to a tools folder
 * All dozen starting patterns are very clearly using accessible techniques
   * Automated accessibility testing of rendered output of said patterns
     * Testing for the basics
