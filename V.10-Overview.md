@@ -4,8 +4,8 @@
 ** Non-drupal specific
 * which is possible by Webpack bundling all non-HTML/Twig assets (sass, javascript, images, icons, fonts)
 * Bootstrap 4 integration containing: (https://getbootstrap.com/docs/4.0/examples/)
-** A dozen or more starting patterns in recommended format
-** Twig file with header notes and declaration of vars, Sass file, JS file, MD file
+* * A dozen or more starting patterns in recommended format
+* * Twig file with header notes and declaration of vars, Sass file, JS file, MD file
 * Style guide step after pages “see northwell / adventist”
 * Simpler starting folder structure
 *1. Remove numbers from folders and filenames 
